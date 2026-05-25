@@ -1,0 +1,47 @@
+body {
+  background-color: #37353E;
+}
+
+h1{
+  color: #D3DAD9;
+  text-align: center;
+}
+img,b{
+  margin-right: 250px;
+  margin-left: 250px;
+   color: #D3DAD9;
+}
+b{
+  margin-right: 200px;
+  margin-left: 300px;
+   color: #D3DAD9;
+}
+button{
+  margin-left: 100px;
+  font-size: 40px;
+  margin-top: 10px;
+  background-color: #37353E;
+  color: #D3DAD9;
+  border-radius: 7px;
+}
+button:hover {
+  background-color: #D3DAD9;
+}
+#Scissor{
+ margin-left: 33%;
+}
+div{
+  line-height: 180%;
+}
+
+#start{
+  margin-left: 45%;
+}
+
+#start:hover{
+  background-color: #D3DAD9;
+  color: #37353E;
+}
+.hide {
+  display: none;
+}
